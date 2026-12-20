@@ -1,0 +1,36 @@
+# Local environments, tests and test output
+__pycache__/
+*.py[cod]
+tests/
+.pytest_cache/
+.coverage
+.venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+
+# Downloaded observations, derived data and run logs
+/data/
+*.fits
+*.fits.gz
+*.fts
+*.h5
+*.hdf5
+*.npy
+*.npz
+!/helpers/AIA_norm_params_log1p.npz
+!/helpers/STEREO_norm_params_log1p_2007_base.npz
+!/helpers/STEREO_norm_params_log1p_2014_base.npz
+!/helpers/stereo_quantile_mapping.npz
+!/helpers/SUVI_norm_params_log1p_g16.npz
+!/helpers/SUVI_norm_params_log1p_g18.npz
+!/helpers/splits/aia.npz
+!/helpers/splits/stereo.npz
+!/helpers/splits/goes.npz
+*.pkl
+*.lock
+*.processing
+*.failed
+*.log
+*_download_log.json
+timestamp_to_file_mapping.csv
